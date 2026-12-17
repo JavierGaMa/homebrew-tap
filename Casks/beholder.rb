@@ -1,9 +1,9 @@
 cask "beholder" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.6.0"
-  sha256 arm:   "474a071d7abf26cdfd4aa8dad0a69de56cdcb3490b85c030b8067555c6f27042",
-         intel: "0236cb931422728e8a165a7a67cee03d801aecb1c08824cb0f46873e0962190f"
+  version "1.7.0"
+  sha256 arm:   "a6c7c3549e24761591e1eb01995c3567288c52611df4d429984274114997ca2a",
+         intel: "5fddbdfe70d17be609c4f9b6c6d0413dfeb5c402a4bc704c216d9b4c34d47df3"
 
   url "https://github.com/JavierGaMa/beholder/releases/download/v#{version}/Beholder_#{version}_#{arch}.dmg"
   name "Beholder"
