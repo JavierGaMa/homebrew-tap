@@ -1,14 +1,14 @@
 cask "beholder" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.7.0"
-  sha256 arm:   "a6c7c3549e24761591e1eb01995c3567288c52611df4d429984274114997ca2a",
-         intel: "5fddbdfe70d17be609c4f9b6c6d0413dfeb5c402a4bc704c216d9b4c34d47df3"
+  version "1.7.1"
+  sha256 arm:   "f02bec47ed3bd29bf496cc59c3e35b59c217c15675f31e226f7e33405d61280c",
+         intel: "a4ca8b63d630b8a465010ef90ecc3a7630265afb759df1bb343c3d6a45fe25f7"
 
-  url "https://github.com/JavierGaMa/beholder/releases/download/v#{version}/Beholder_#{version}_#{arch}.dmg"
+  url "https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v#{version}/Beholder_#{version}_#{arch}.dmg"
   name "Beholder"
   desc "Network traffic inspector for React Native apps on Android emulators"
-  homepage "https://github.com/JavierGaMa/beholder"
+  homepage "https://github.com/JavierGaMa/homebrew-tap"
 
   app "Beholder.app"
 
