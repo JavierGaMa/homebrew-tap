@@ -5,6 +5,8 @@ import re
 import sys
 from pathlib import Path
 
+TAP = "https://github.com/JavierGaMa/homebrew-tap"
+
 
 def checksum(path):
     with path.open("rb") as file:
@@ -41,6 +43,9 @@ def macos(assets, url, version):
     text = replace_line(text, r'^  version "[^"]+"$', f'  version "{version}"')
     text = replace_line(text, r'^  sha256 arm: +"[a-f0-9]{64}",$', f'  sha256 arm:   "{hashes["aarch64"]}",')
     text = replace_line(text, r'^ +intel: +"[a-f0-9]{64}"$', f'         intel: "{hashes["x64"]}"')
+    dmg_url = TAP + "/releases/download/macos-v#{version}/Beholder_#{version}_#{arch}.dmg"
+    text = replace_line(text, r'^  url "[^"]+"$', f'  url "{dmg_url}"')
+    text = replace_line(text, r'^  homepage "[^"]+"$', f'  homepage "{TAP}"')
     return {"version": version, "platforms": platforms}, text, f"{version} · " + " · ".join(links)
 
 
@@ -73,7 +78,7 @@ def update(tag, assets):
         if tuple(map(int, version.split("."))) <= tuple(map(int, current.split("."))):
             raise ValueError(f"Cannot downgrade {current} to {version}")
 
-    url = f"https://github.com/JavierGaMa/homebrew-tap/releases/download/{tag}"
+    url = f"{TAP}/releases/download/{tag}"
     if channel == "macos":
         label = "macOS downloads"
         manifest, cask, links = macos(assets, url, version)

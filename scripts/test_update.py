@@ -1,6 +1,7 @@
 import base64
 import hashlib
 import json
+import re
 import shutil
 import unittest
 from contextlib import chdir
@@ -22,8 +23,8 @@ class ReleaseTest(unittest.TestCase):
         self.mac = Path("updates/macos.json")
         self.android = Path("updates/android.json")
 
-    def add_mac(self, arch):
-        name = self.assets / f"Beholder_1.10.0_{arch}"
+    def add_mac(self, arch, version="1.10.0"):
+        name = self.assets / f"Beholder_{version}_{arch}"
         Path(f"{name}.dmg").write_bytes(arch.encode())
         Path(f"{name}.app.tar.gz").write_bytes(b"archive")
         Path(f"{name}.app.tar.gz.sig").write_bytes(base64.b64encode(arch.encode()) + b"\n")
@@ -39,6 +40,32 @@ class ReleaseTest(unittest.TestCase):
         }
         (self.assets / "beholder-update.json").write_text(json.dumps(data))
         return apk
+
+    def test_legacy_cask_switches_only_after_both_dmgs_are_available(self):
+        legacy = re.sub(r'(?m)^  version "[^"]+"$', '  version "1.7.0"', self.cask.read_text())
+        legacy = legacy.replace("homebrew-tap/releases/download/macos-v", "beholder/releases/download/v")
+        self.cask.write_text(legacy)
+        self.add_apk("0.6.1")
+        update("android-v0.6.1", self.assets)
+        self.assertEqual(self.cask.read_text(), legacy)
+
+        self.add_mac("aarch64", "1.7.1")
+        self.add_mac("x64", "1.7.1")
+        intel = self.assets / "Beholder_1.7.1_x64.dmg"
+        intel.write_bytes(b"")
+        with self.assertRaisesRegex(ValueError, "Incomplete release"):
+            update("macos-v1.7.1", self.assets)
+        self.assertEqual(self.cask.read_text(), legacy)
+        self.assertFalse(self.mac.exists())
+
+        intel.write_bytes(b"x64")
+        update("macos-v1.7.1", self.assets)
+        cask = self.cask.read_text()
+        self.assertIn('version "1.7.1"', cask)
+        self.assertIn(
+            "homebrew-tap/releases/download/macos-v#{version}/Beholder_#{version}_#{arch}.dmg", cask
+        )
+        self.assertNotIn("beholder/releases/download/", cask)
 
     def test_independent_channels_and_homebrew_checksums(self):
         self.add_mac("aarch64")
