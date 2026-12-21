@@ -23,7 +23,7 @@ If you installed a DMG through version 1.7.0, replace Beholder in Applications w
 
 ## Android
 
-**Android download** will appear here after the first public Android release.
+**Android download** [beholder-0.6.1.apk](https://github.com/JavierGaMa/homebrew-tap/releases/download/android-v0.6.1/beholder-0.6.1.apk)
 
 Install the signed APK. If you have version 0.6.0 or earlier, install the new APK over your existing signed release once. Future updates are available in **Settings → App updates**.
 
