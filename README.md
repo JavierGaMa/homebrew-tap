@@ -1,18 +1,34 @@
-# homebrew-tap
+# Beholder
 
-Homebrew tap for [Beholder](https://github.com/JavierGaMa/beholder), the network traffic inspector for React Native apps on Android emulators.
+Download Beholder for macOS or Android. Both apps check this public tap for updates. Each release has its own version and download links.
 
-## Install
+## macOS
+
+**macOS downloads** will appear here after the first public macOS release.
+
+Install with Homebrew.
 
 ```bash
 brew install --cask JavierGaMa/tap/beholder
 ```
 
-## Update
+To update an existing Homebrew installation, run both commands.
 
 ```bash
 brew update
 brew upgrade --cask beholder
 ```
 
-The cask is refreshed on every Beholder release. If something breaks, open an issue in the [main repository](https://github.com/JavierGaMa/beholder/issues).
+If you installed a DMG through version 1.7.0, replace Beholder in Applications with the new version once. After that you can update in the app. The DMGs are not notarized.
+
+## Android
+
+**Android download** will appear here after the first public Android release.
+
+Install the signed APK. If you have version 0.6.0 or earlier, install the new APK over your existing signed release once. Future updates are available in **Settings → App updates**.
+
+## Releases
+
+See [all releases](https://github.com/JavierGaMa/homebrew-tap/releases) for older builds. The archives, signatures and JSON files are for automatic updates.
+
+The **Update downloads** workflow refreshes the download links and the corresponding manifest on each stable release. macOS releases also update the cask checksums. To retry after a failed refresh, run that workflow on `main` with the public tag, such as `macos-v1.7.1` or `android-v0.6.1`.
