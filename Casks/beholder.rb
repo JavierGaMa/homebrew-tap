@@ -1,9 +1,9 @@
 cask "beholder" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.7.1"
-  sha256 arm:   "f02bec47ed3bd29bf496cc59c3e35b59c217c15675f31e226f7e33405d61280c",
-         intel: "a4ca8b63d630b8a465010ef90ecc3a7630265afb759df1bb343c3d6a45fe25f7"
+  version "1.7.2"
+  sha256 arm:   "ef43d1bc1990490389d1c9762db751b4e3804a738cdb9bd27d26f7df40b96103",
+         intel: "5f26cdb951442df76bf89efb8358e38d974425a8469869ea63c38170d27a181c"
 
   url "https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v#{version}/Beholder_#{version}_#{arch}.dmg"
   name "Beholder"

@@ -4,7 +4,7 @@ Download Beholder for macOS or Android. Both apps check this public tap for upda
 
 ## macOS
 
-**macOS downloads** 1.7.1 · [Apple Silicon](https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.1/Beholder_1.7.1_aarch64.dmg) · [Intel](https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.1/Beholder_1.7.1_x64.dmg)
+**macOS downloads** 1.7.2 · [Apple Silicon](https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.2/Beholder_1.7.2_aarch64.dmg) · [Intel](https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.2/Beholder_1.7.2_x64.dmg)
 
 to use 
 ```bash

@@ -1,13 +1,13 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.1/Beholder_1.7.1_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpck1rWElMdTFFWlhKQWp4eURaWXZmVmRyWTVvYzdodGVKYWx6WlRXWmFSQUN3TUhzWFo3QmVyTmYwcHo5SXgvMHY0aG9JZmRYTDhqTW1DZ1pmU1VMMkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODczNzQ5CWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpiTWRqdUVlbUFzaG9Gd0lCSzQrT05qRjRoUkx3eFZtZTJ4RXZ0WjBLc2VrL2RPeDk1ZVdsVVBaVUlGeXJhNGd1K0kxMWxKeXdDRzNMZ3BhVklrc0REUT09Cg=="
+      "url": "https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.2/Beholder_1.7.2_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckVWK01aeW9BTDZPM0NJS3FjRHdtZ0pmZVErOHFFNks0NmtQYkJycFB5LzZ5a2l1LzdZUUFzblNhL2NZM0E2SXJRc1lkNlhtV1dZMU5yblFiazRKRkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTExMTExCWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpYMHo3Y1BJclR3K1ZxZldEWVpvZlhOa3lTdmVWZkNDWDFBbXBoNVF6Rzh0eGk0Mzl3ckE5VDF1MXc3aHFoalh4d3RNaUQxRzFxUWQ0TFZ0bHVaTGVDUT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.1/Beholder_1.7.1_x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckRmbXg2KzNtWlRjSXFlWnJlSmpTMTcxdUVWWU9FbWJraU5JK05uZVg4U0NZZnBGWXVzVmorR0ZVVEcwcmRSUUxwcG1BTlRNMXo2ekxQczlpTWM5TndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODczNzU2CWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpEcmFvTVpUaEorbldESGp0SEhGdEN5Mld0YnRjeGZCbStWVmJxOWtySEpZelVSRDlkQ2l4ZnVITmN0OEhDbGZ0aStuVy9nSXFmWmlFejd0RDlwMXhBUT09Cg=="
+      "url": "https://github.com/JavierGaMa/homebrew-tap/releases/download/macos-v1.7.2/Beholder_1.7.2_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckYvdHVzR0VjcHVNSkZKK3NwRUllWWlBbTlyT1EvSU9zN2dDcVNuenlRQ0YwUDJYRmowQUMrNnJHdml1Uk1Bc0ZHd2xJbEpIeFhmd1kwM0ROVEVnN1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTExMTIyCWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpEQ3BYSy9SR2pXMjVZVEtxaGFpa3NrY1BlM2U1ZTBuVFhWeHVWd3hXL3k4ZnEyVkU5THNLaGpFbXUxd2VVc1JlMVYxSDNWU1NaMU1VcDBqQ3I1eHhCQT09Cg=="
     }
   }
 }
